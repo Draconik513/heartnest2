@@ -23,8 +23,8 @@ const FloatingText = ({ text, delay = 0 }) => {
 export default function BirthdayMessage({ onComplete }) {
   const [step, setStep] = useState(0);
   const [showConfetti, setShowConfetti] = useState(false);
-  const name = "Devinmut🤏";
-  const birthDate = "";
+  const name = "Rafly Pasiwaratu";
+  const birthDate = "07 April 2026";
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -56,12 +56,20 @@ export default function BirthdayMessage({ onComplete }) {
         <FallingText colors={["#ff00ff", "#ffffff"]} />
       </div>
 
+      {/* Tombol Skip */}
+      <button
+        onClick={onComplete}
+        className="absolute top-4 right-4 z-50 px-4 py-2 text-sm text-white border border-pink-400 rounded-full hover:bg-pink-400 hover:text-black transition-all duration-300"
+      >
+        Skip →
+      </button>
+
       {/* Konten Utama */}
       <div className="absolute inset-0 flex flex-col items-center justify-center z-10 p-4 overflow-y-auto">
         {step === 0 && (
           <>
-            <FloatingText text="Happy Valentine" delay={0} />
-            <FloatingText text="Happy Valentine" delay={1.5} />
+            <FloatingText text="Happy Birthday" delay={0} />
+            <FloatingText text="Happy Birthday" delay={1.5} />
           </>
         )}
 
@@ -94,7 +102,7 @@ export default function BirthdayMessage({ onComplete }) {
             }`}
           >
             <div className="text-3xl md:text-6xl font-bold text-pink-400 mb-8 neon-text">
-              Happy Valentine!
+              Happy Birthday!
             </div>
           </div>
         )}
@@ -106,7 +114,7 @@ export default function BirthdayMessage({ onComplete }) {
             }`}
           >
             <p className="text-base md:text-xl text-white leading-relaxed">
-              To the most amazing woman in my life, Happy Valentine’s Day, my
+              To the most amazing man in my life, Happy Birthday, my
               love. Every moment with you feels like a beautiful dream I never
               want to wake up from. Thank you for filling my days with warmth,
               smiles, and love in ways words can’t fully describe. I pray for

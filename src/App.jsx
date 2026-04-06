@@ -11,7 +11,7 @@ export default function App() {
   const [showBirthday, setShowBirthday] = useState(false);
   const [currentPage, setCurrentPage] = useState("home");
 
-  const correctPassword = "BaCiL"; // Change this to your secret password
+  const correctPassword = "cacasayangrafly"; // Change this to your secret password
 
   const handleUnlock = () => {
     setShowCountdown(true);

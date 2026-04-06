@@ -5,24 +5,24 @@ import { useState } from "react";
 const songs = [
   {
     id: 1,
-    title: "Ini Abadi",
-    artist: "Perunggu",
+    title: "Me and U",
+    artist: "Tems",
     embedUrl:
-      "https://open.spotify.com/embed/track/6cgBRhTzwk0OBhRX2E5F3V?utm_source=generator",
+      "https://open.spotify.com/embed/track/4nFrcGM7MY1mpoQCC7Kefj?utm_source=generator",
   },
   {
     id: 2,
-    title: "Kota Ini Tak Sama Tanpamu",
-    artist: "Nadhif Basalamah",
+    title: "Location Unknown",
+    artist: "HONNE, BEKA",
     embedUrl:
-      "https://open.spotify.com/embed/track/13CwOTXUgBugeBByE9oIWb?utm_source=generator",
+      "https://open.spotify.com/embed/track/43kiDtoYD0nDJYxzQwclpT?utm_source=generator",
   },
   {
     id: 3,
-    title: "Mesra Mesraanya Kecil Kecilan Saja",
-    artist: "Sal Sapriadi",
+    title: "Mirror",
+    artist: "Justin Timberlake",
     embedUrl:
-      "https://open.spotify.com/embed/track/3TW8XLF8PyA3kFsV1l5713?utm_source=generator",
+      "https://open.spotify.com/embed/track/4rHZZAmHpZrA3iH5zx8frV?utm_source=generator",
   },
 ];
 

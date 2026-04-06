@@ -1,11 +1,33 @@
 import { useState } from 'react';
 import januaryImg from '../assets/images/calendar/january.jpg';
+import februaryImg from '../assets/images/calendar/february.jpg';
+import marchImg from '../assets/images/calendar/march.jpg';
+import aprilImg from '../assets/images/calendar/april.jpg';
+import mayImg from '../assets/images/calendar/may.jpg';
+import juneImg from '../assets/images/calendar/june.jpg';
+import julyImg from '../assets/images/calendar/july.jpg';
+import augustImg from '../assets/images/calendar/august.jpg';
+import septemberImg from '../assets/images/calendar/september.jpg';
+import octoberImg from '../assets/images/calendar/october.jpg';
+import novemberImg from '../assets/images/calendar/november.jpg';
+import decemberImg from '../assets/images/calendar/december.jpg';
 
 export default function LoveCalendar() {
   const [activeIndex, setActiveIndex] = useState(null);
 
   const favoritePhotos = [
-    { month: "First Fotbar😁", image: januaryImg, description: "" }
+    { month: "January", image: januaryImg, description: "inii foto pertama kali kita main dan ini pertama kali aku dibonceng kamuu" },
+    { month: "February", image: februaryImg, description: "inii pertama kali kita fto barengg" },
+    { month: "March", image: marchImg, description: "kita disini lucu bangett yaa" },
+    { month: "April", image: aprilImg, description: "ini fto pas aku suprise in ultah kmuu" },
+    { month: "May", image: mayImg, description: "DISINI KAMU LUCU BANGETTT SUMPAH" },
+    { month: "June", image: juneImg, description: "lucuu sukaa" },
+    { month: "July", image: julyImg, description: "imutttt" },
+    { month: "August", image: augustImg, description: "inii pas aku ultah lucuu bangett sayangnya pas ngasi kado nya kita ga ada fto nyaa" },
+    { month: "September", image: septemberImg, description: "bungaa kesekian kali nyaa" },
+    { month: "October", image: octoberImg, description: "kmu lagi ngerjain soall aku dapet dri iqball" },
+    { month: "November", image: novemberImg, description: "ini seharian sama kamu seneng bangett" },
+    { month: "December", image: decemberImg, description: "🤩🤩" }
   ];
 
   const handleToggle = (index) => {
@@ -58,3 +80,4 @@ export default function LoveCalendar() {
     </div>
   );
 }
+

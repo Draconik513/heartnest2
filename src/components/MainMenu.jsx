@@ -8,7 +8,7 @@ import LovePuzzle from './LovePuzzle';
 import LoveNotes from './LoveNotes';
 import MusicPlayer from './MusicPlayer';
 import { FaHome, FaImages, FaCalendarAlt, FaPuzzlePiece, FaHeart, FaMusic } from 'react-icons/fa';
-import bg from '../assets/bg-space.jpg';
+import bgVideo from '../assets/sounds/vidiobackground.mp4';
 import ustogether from '../assets/images/couple2.jpg';
 
 const RelationshipTimer = () => {
@@ -22,7 +22,7 @@ const RelationshipTimer = () => {
   });
 
   useEffect(() => {
-    const startDate = new Date('1025-04-04');
+    const startDate = new Date('2025-01-25');
     const updateTimer = () => {
       const now = new Date();
       const diff = now - startDate;
@@ -45,7 +45,7 @@ const RelationshipTimer = () => {
   return (
     <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-8">
       {Object.entries(duration).map(([unit, value]) => (
-        <div key={unit} className="bg-pink-800 bg-opacity-50 p-4 rounded-lg text-center">
+        <div key={unit} className="bg-pink-800 bg-opacity-10 p-4 rounded-lg text-center">
           <div className="text-3xl font-bold text-pink-200">{Math.floor(value)}</div>
           <div className="text-sm text-pink-300 uppercase">{unit}</div>
         </div>
@@ -80,14 +80,16 @@ export default function MainMenu({ currentPage, setCurrentPage }) {
   return (
     <div
       className="min-h-screen bg-gradient-to-br from-purple-900 via-pink-900 to-purple-900 bg-fixed relative"
-      style={{
-        backgroundImage: `url(${bg})`,
-        backgroundSize: 'cover',
-        backgroundRepeat: 'no-repeat',
-        backgroundPosition: 'center'
-      }}
       onClick={handleClick}
     >
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="fixed inset-0 w-full h-full object-cover z-0"
+        src={bgVideo}
+      />
       {showHearts.map(heart => (
         <div
           key={heart.id}
@@ -102,10 +104,10 @@ export default function MainMenu({ currentPage, setCurrentPage }) {
         </div>
       ))}
 
-      <div className="container mx-auto px-4 py-8">
+      <div className="container mx-auto px-4 py-8 relative z-10">
         <div className="flex flex-col md:flex-row">
           <div className="w-full md:w-64 mb-8 md:mb-0 md:mr-8">
-            <div className="bg-pink-900 bg-opacity-50 backdrop-blur-md rounded-2xl p-6 shadow-xl border border-pink-400 border-opacity-30">
+            <div className="bg-pink-900 bg-opacity-10 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-pink-400 border-opacity-30">
               <h2 className="text-2xl font-bold text-pink-200 mb-6 text-center">Our Love Journey</h2>
               <nav>
                 <ul className="space-y-3">
@@ -135,13 +137,13 @@ export default function MainMenu({ currentPage, setCurrentPage }) {
           </div>
 
           <div className="flex-1">
-            <div className="bg-pink-900 bg-opacity-50 backdrop-blur-md rounded-2xl p-6 shadow-xl border border-pink-400 border-opacity-30 min-h-[80vh]">
+            <div className="bg-pink-900 bg-opacity-10 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-pink-400 border-opacity-30 min-h-[80vh]">
               {currentPage === 'home' && (
                 <div className="text-center">
                   <h1 className="text-4xl font-bold text-pink-200 mb-6">Welcome to Our Special Place</h1>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-                    <div className="bg-pink-800 bg-opacity-50 rounded-xl p-6 border border-pink-400 border-opacity-30">
+                    <div className="bg-pink-800 bg-opacity-10 rounded-xl p-6 border border-pink-400 border-opacity-30">
                       <h2 className="text-2xl font-semibold text-pink-100 mb-4">Our Love Timeline</h2>
                       <RelationshipTimer />
                     </div>
@@ -159,28 +161,28 @@ export default function MainMenu({ currentPage, setCurrentPage }) {
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div className="bg-pink-800 bg-opacity-50 p-4 rounded-xl border border-pink-400 border-opacity-30">
+                    <div className="bg-pink-800 bg-opacity-10 p-4 rounded-xl border border-pink-400 border-opacity-30">
                       <h3 className="text-xl font-semibold text-pink-200 mb-2">Special Dates</h3>
                       <ul className="text-pink-300 space-y-2">
-                        <li>First Meet: August 17, 1945</li>
-                        <li>First Date: Oktober 30, 1950</li>
-                        <li>Anniversary: August 20, 1945</li>
+                        <li>First Meet: January 26, 2025</li>
+                        <li>First Date: January 26, 2025</li>
+                        <li>Anniversary: January 25, 2005</li>
                       </ul>
                     </div>
-                    <div className="bg-pink-800 bg-opacity-50 p-4 rounded-xl border border-pink-400 border-opacity-30">
+                    <div className="bg-pink-800 bg-opacity-10 p-4 rounded-xl border border-pink-400 border-opacity-30">
                       <h3 className="text-xl font-semibold text-pink-200 mb-2">Our Places</h3>
                       <ul className="text-pink-300 space-y-2">
-                        <li>Favorite Cafe: 🤔🤔 </li>
-                        <li>Favorite Park: Tamannya KAFA</li>
-                        <li>Favorite Restaurant: All you can eart (WARTEG)</li>
+                        <li>Favorite Cafe: -</li>
+                        <li>Favorite Park: -</li>
+                        <li>Favorite Restaurant: -</li>
                       </ul>
                     </div>
-                    <div className="bg-pink-800 bg-opacity-50 p-4 rounded-xl border border-pink-400 border-opacity-30">
+                    <div className="bg-pink-800 bg-opacity-10 p-4 rounded-xl border border-pink-400 border-opacity-30">
                       <h3 className="text-xl font-semibold text-pink-200 mb-2">Memories</h3>
                       <ul className="text-pink-300 space-y-2">
-                        <li>Trips Together: 9999x </li>
-                        <li>Movies Watched: infinity </li>
-                        <li>Songs Shared: ngga kehitung </li>
+                        <li>Trips Together: -</li>
+                        <li>Movies Watched: -</li>
+                        <li>Songs Shared: -</li>
                       </ul>
                     </div>
                   </div>
